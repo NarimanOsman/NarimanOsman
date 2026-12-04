@@ -1,94 +1,73 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:6366F1,100:EC4899&height=170&section=header&text=Hi,%20I'm%20Nariman%20Osman&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%E2%80%A2%20Data%20Analyst&descSize=18&descAlignY=68&descColor=ffffff" width="100%" alt="Nariman Osman"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:14B8A6&height=6&section=header" width="100%"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=560&lines=Turning+data+into+decisions;Machine+Learning+%26+NLP;Power+BI+Dashboards;Building+AI+apps+in+Rwanda" alt="Intro"/>
-</p>
+<table>
+<tr>
+<td width="230" align="center" valign="middle">
+  <img src="https://avatars.githubusercontent.com/u/207444128?s=400&v=4" width="200" alt="Nariman Osman"/>
+</td>
+<td valign="middle">
 
-<p align="center">
-  <a href="https://nariman-osman-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/nariman-osman-b9a8783a3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://huggingface.co/NarimanOsman2025"><img src="https://img.shields.io/badge/Hugging%20Face-FFB000?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/></a>
-  <a href="mailto:narimanrobo8@gmail.com"><img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<h1>Nariman Osman</h1>
 
-<br/>
+<b>Data Scientist &nbsp;·&nbsp; Data Analyst &nbsp;·&nbsp; AI App Builder</b><br/>
+📍 Rwanda 🇷🇼
 
-<h3 align="center">About me</h3>
+<p>I turn raw data into clear decisions — building <b>machine learning models</b>, <b>Power BI dashboards</b> and <b>AI-powered web apps</b> that solve real problems.</p>
 
-<p align="center">
-  I'm a data scientist from <b>Rwanda</b> 🇷🇼 who builds <b>machine learning models</b>,<br/>
-  <b>business dashboards</b> and <b>AI-powered web apps</b> that turn raw data into clear decisions.
-</p>
+<a href="https://nariman-osman-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/nariman-osman-b9a8783a3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://huggingface.co/NarimanOsman2025"><img src="https://img.shields.io/badge/Hugging%20Face-F59E0B?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/></a> <a href="mailto:narimanrobo8@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<br/>
-
-<h3 align="center">Tech stack</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,js,ts,react,nextjs,nodejs,django,mongodb,html,css,git,github,vscode&perline=15" alt="Tech stack"/>
-</p>
-<p align="center">
-  <sub>Also: Pandas · NumPy · Jupyter · Streamlit · Gradio · Power BI · Tableau · Excel · SQL</sub>
-</p>
-
-<br/>
-
-<h3 align="center">Featured projects</h3>
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/NarimanOsman/Customer-Feedback-Analyzer">🧠 Customer Feedback Analyzer</a></b><br/>
-      <sub>Helps small shops and restaurants understand what their customers say.</sub><br/><br/>
-      <code>Python</code> <code>NLP</code>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/NarimanOsman/products-recommender">🛍️ Products Recommender</a></b><br/>
-      <sub>Machine learning recommendation system. <a href="https://nariman-products-recommender.vercel.app">Live demo ↗</a></sub><br/><br/>
-      <code>Python</code> <code>ML</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/NarimanOsman/sentiment_analysis_pretrained_roberta">💬 Sentiment Analysis</a></b><br/>
-      <sub>Text sentiment classification with a pretrained RoBERTa model.</sub><br/><br/>
-      <code>Python</code> <code>Transformers</code>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/NarimanOsman/Power-BI-Dashboards-Portfolio">📊 Power BI Portfolio</a></b><br/>
-      <sub>End-to-end business intelligence dashboards and analytics.</sub><br/><br/>
-      <code>Power BI</code> <code>Excel</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/NarimanOsman/climate-_forecast">🌦️ Climate Forecast</a></b><br/>
-      <sub>Forecasts which climate conditions in a region suit plantation.</sub><br/><br/>
-      <code>Python</code> <code>Jupyter</code>
-    </td>
-    <td width="50%" valign="top">
-      <b><a href="https://github.com/NarimanOsman/governor_tracker">🏛️ Governor Tracker</a></b><br/>
-      <sub>JavaScript web application. <a href="https://wauvision.vercel.app">Live demo ↗</a></sub><br/><br/>
-      <code>JavaScript</code>
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <br/>
 
-<h3 align="center">GitHub activity</h3>
+## ✦ What I do
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NarimanOsman&theme=default" width="100%" alt="Contributions"/>
-</p>
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+  <h3>🤖 Machine Learning</h3>
+  <sub>Classification, recommendation and NLP models — from notebook to deployed demo.</sub><br/><br/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn" height="40"/>
+</td>
+<td width="33%" valign="top" align="center">
+  <h3>📊 Analytics & BI</h3>
+  <sub>Business dashboards and data stories that make numbers easy to act on.</sub><br/><br/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
+</td>
+<td width="33%" valign="top" align="center">
+  <h3>🌐 AI Web Apps</h3>
+  <sub>Web interfaces that put models in people's hands.</sub><br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,django,nodejs" height="40"/>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NarimanOsman&theme=default" height="170" alt="Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NarimanOsman&theme=default" height="170" alt="Languages"/>
-</p>
+## ✦ Featured work
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:EC4899&height=90&section=footer" width="100%" alt=""/>
-</p>
+| | Project | Description | Links |
+|:-:|:--|:--|:-:|
+| 🧠 | **Customer Feedback Analyzer** | Helps small shops and restaurants understand what their customers say | [Code](https://github.com/NarimanOsman/Customer-Feedback-Analyzer) |
+| 🛍️ | **Products Recommender** | Machine learning product recommendation system | [Code](https://github.com/NarimanOsman/products-recommender) · [Demo](https://nariman-products-recommender.vercel.app) |
+| 💬 | **Sentiment Analysis** | Text sentiment classification with a pretrained RoBERTa model | [Code](https://github.com/NarimanOsman/sentiment_analysis_pretrained_roberta) |
+| 📊 | **Power BI Portfolio** | End-to-end business intelligence dashboards and analytics | [Code](https://github.com/NarimanOsman/Power-BI-Dashboards-Portfolio) |
+| 🌦️ | **Climate Forecast** | Forecasts which climate conditions in a region suit plantation | [Code](https://github.com/NarimanOsman/climate-_forecast) |
+| 🏛️ | **Governor Tracker** | JavaScript web application | [Code](https://github.com/NarimanOsman/governor_tracker) · [Demo](https://wauvision.vercel.app) |
+
+## ✦ Toolbox
+
+<img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nextjs,nodejs,django,mongodb,pytorch,sklearn,git,github,vscode&perline=15" alt="Toolbox"/>
+
+## ✦ On GitHub
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NarimanOsman&theme=nord_bright" width="100%" alt="Contributions"/>
+
+<br/>
+
+<p align="center"><sub>Open to internships, collaborations and data / AI projects — let's build something useful together.</sub></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:14B8A6&height=6&section=footer" width="100%"/>
